@@ -58,4 +58,3 @@ jupyter notebook notebooks/waste_classification_transfer_learning.ipynb
 ## 👤 Author
 
 Muhammad Ahsan — CS undergraduate, FAST-NUCES Karachi
-[LinkedIn] · [GitHub] · [Fiverr/Upwork — coming soon]
