@@ -1,0 +1,28 @@
+# Data (don't commit raw datasets — too large for GitHub, link to source instead)
+o-vs-r-split/
+o-vs-r-split-reduced-1200.zip
+*.zip
+
+# Trained model weights / checkpoints (large binary files)
+*.keras
+*.h5
+*.weights
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+venv/
+.venv/
+env/
+
+# Environment / secrets
+.env
+
+# OS junk
+.DS_Store
+Thumbs.db
