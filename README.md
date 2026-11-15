@@ -42,7 +42,7 @@ A reduced (~1,200 image) subset of an organic-vs-recyclable waste image dataset,
 ## 🚀 How to Run
 
 ```bash
-git clone https://github.com/<your-username>/waste-classification-transfer-learning.git
+git clone https://github.com/muhammadahsan3/waste-classification-transfer-learning.git
 cd waste-classification-transfer-learning
 pip install -r requirements.txt
 jupyter notebook notebooks/waste_classification_transfer_learning.ipynb
